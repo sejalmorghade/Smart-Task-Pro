@@ -6,7 +6,7 @@
 - **Full Name:** Sejal Pramod Morghade
 - **Duration:** 8 Weeks
 - **Project Name:** SmartTask Pro
-- **Internship Task:** Desktop To-Do List Application using Python
+- **Internship Task:** To-Do List (TKINTER GUI)
 
 ---
 
@@ -161,44 +161,44 @@ python main.py
 
 ### Dashboard
 
-![Dashboard](Screenshots/01_dashboard.png)
+![Dashboard](screenshots/01_dashboard.png)
 
 ### All Tasks
 
-![All Tasks](Screenshots/02_all_tasks.png)
+![All Tasks](screenshots/02_all_tasks.png)
 
 ### Completed Tasks
 
-![Completed Tasks](Screenshots/03_completed.png)
+![Completed Tasks](screenshots/03_completed.png)
 
 ### Pending Tasks
 
-![Pending Tasks](Screenshots/04_pending.png)
+![Pending Tasks](screenshots/04_pending.png)
 
 ### Settings
 
-![Settings](Screenshots/05_settings.png)
+![Settings](screenshots/05_settings.png)
 
 ### About
 
-![About](Screenshots/06_about.png)
+![About](screenshots/06_about.png)
 
 ### Add Task
 
-![Add Task](Screenshots/07_add_task.png)
+![Add Task](screenshots/07_add_task.png)
 
 ### Delete Task
 
-![Delete Task](Screenshots/08_delete_task.png)
+![Delete Task](screenshots/08_delete_task.png)
 
 ---
 
 ## Documentation
 
-Project documentation is available inside the **Documentation** folder:
+Project documentation is available inside the **documentation** folder:
 
-- SmartTask_Pro_Documentation.docx
-- SmartTask_Pro_Documentation.pdf
+- SmartTaskPro_Documentation.docx
+- SmartTaskPro_Documentation.pdf
 
 ---
 
